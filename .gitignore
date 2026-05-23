@@ -1,0 +1,12 @@
+# Compilados do Maven
+target/
+*.class
+
+# Arquivos do VS Code / IDEs
+.settings/
+.bin/
+.classpath
+.project
+.idea/
+*.iml
+.vscode/
